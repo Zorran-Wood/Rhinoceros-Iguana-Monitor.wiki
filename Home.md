@@ -15,7 +15,7 @@ As of 2021 I have changed my mind on which Cyclura I want. I have chosen the Cyc
 
 
 **Planning the Enclosure**
-Being that the Iguana is about a foot long out of the egg I decided to get a small enclosure for the first year or so of its life. Depending on how fast they grow will determine when I'll need to make a new cage cause making a cage will be a lot cheaper than buying a pre-made one. So I'm starting out with a 36" x 18" x 24" tank which can be seen ``[here](https://www.amazon.com/Exo-Terra-Glass-Terrarium-24-Inch/dp/B001NOBA2Y)`` 
+Being that the Iguana is about a foot long out of the egg I decided to get a small enclosure for the first year or so of its life. Depending on how fast they grow will determine when I'll need to make a new cage cause making a cage will be a lot cheaper than buying a pre-made one. So I'm starting out with a 36" x 18" x 24" tank which can be seen [here](https://www.amazon.com/Exo-Terra-Glass-Terrarium-24-Inch/dp/B001NOBA2Y)
 
 The enclosure will last me probably only a year or so before he gets too big and by that time I'll have to get bigger one either made or build one from scratch.
 
