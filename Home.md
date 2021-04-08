@@ -6,12 +6,11 @@ I wanted to create this project when I found out that a raspberry pi can be prog
 
 About a year ago I found out what _Cyclura_ are and I fell in love with these animals, specifically the species known as the _Rhinoceros Iguana_. The Wiki about them can be found [here](https://en.wikipedia.org/wiki/Rhinoceros_iguana).
 
-After countless months of researching, growing more fond of these lizards and learning the history, I found out that they surprisingly with enough patience and persistence they can be great pets. Being an iguana which is known for aggressive behavior thanks to the [the Green Iguana](https://en.wikipedia.org/wiki/Green_iguana) makes the average person want to duck and cover. 
-Although out of all of the [Cyclura](https://en.wikipedia.org/wiki/Cyclura) family the Rhinoceros Iguana has been said to be the most aggressive but according to multiple pet owners and business owners its all opinionated. [Cubans](https://en.wikipedia.org/wiki/Cyclura_nubila) are said to be the most docile, but again its all opinionated. I chose the Rhinoceros Iguana just cause I thought they looked the best. 
+After countless months of researching, growing more fond of these lizards and learning the history, I found out that they surprisingly with enough patience and persistence, can be great pets. Being an iguana which is known for aggressive behavior thanks to the [the Green Iguana](https://en.wikipedia.org/wiki/Green_iguana) makes the average person want to duck and cover. Fortunately the Cyclura family isn't as aggressive as one would think. The intelligence and depth to these animals makes them unique. 
+Although out of all of the [Cyclura](https://en.wikipedia.org/wiki/Cyclura) family the Rhinoceros Iguana has been said to be the most aggressive and the largest, but according to multiple pet owners and business owners it's all opinionated. [Cubans](https://en.wikipedia.org/wiki/Cyclura_nubila) are said to be the most docile, but again its all opinionated. I chose the Rhinoceros Iguana just cause I thought they looked the best. 
 
 *Update*
-As of 2021 I have changed my mind on which Cyclura I want. I have chosen the Cyclura Lewisi Cuban hybrid, they are a mix of the [Blue iguana](https://en.wikipedia.org/wiki/Blue_iguana) and the [Cuban iguana](https://en.wikipedia.org/wiki/Cyclura_nubila). These hybrids look beautiful and they are quite tame compared to the Rhinos.
-
+As of 2021 I have been on the fence about which Cyclura I want. I am stuck between the Cyclura Lewisi Cuban hybrid and the Rhinoceros Iguana. I will have to wait and see when I go to Ty Park to see these animals in person then I will make the final choice.
 
 
 **Planning the Enclosure**
