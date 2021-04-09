@@ -24,7 +24,7 @@ The enclosure will last me probably only a year or so before he gets too big and
 We will start with the sensors
 
 //dht22[photo for connection](https://cdn.discordapp.com/attachments/568287394202255381/829170439435583548/EBTFiGf.png)
-
+https://pimylifeup.com/raspberry-pi-humidity-sensor-dht22/
 //uva/uvb sensor
 
 //water level sensor
