@@ -25,7 +25,10 @@ We will start with the sensors
 
 //dht22[photo for connection](https://cdn.discordapp.com/attachments/568287394202255381/829170439435583548/EBTFiGf.png)
 https://pimylifeup.com/raspberry-pi-humidity-sensor-dht22/
+
+
 //uva/uvb sensor
+https://github.com/adafruit/Adafruit_VEML6075/blob/master/Adafruit_VEML6075.h
 
 //water level sensor
 tutorial for sensor 
